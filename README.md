@@ -53,7 +53,7 @@ depends only on `propext`, `Classical.choice` and `Quot.sound`.
 
 ## Building
 
-Lean `v4.35.0-rc3`, Mathlib `v4.35.0-rc3`.
+Lean `v4.36.0`, Mathlib `v4.36.0`.
 
 ```bash
 lake exe cache get        # prebuilt Mathlib

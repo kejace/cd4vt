@@ -35,7 +35,7 @@ theorem forall_concat {X : Type*} [TopologicalSpace X] {n : ℕ}
     have hboth := Set.union_subset (Set.range_subset_iff.mpr hfirst)
       (Set.range_subset_iff.mpr (hF (Fin.last n)))
     have htrans : Set.range
-        ((concat (p ∘ Fin.castSucc) (fun k ↦ F k.castSucc)).trans (F (Fin.last n))) ⊆ P :=
+        ((concat (p ∘ Fin.castSucc) (fun k ↦ F k.castSucc)).trans (F (Fin.last n))) ⊆ {x | P x} :=
       (trans_range (concat (p ∘ Fin.castSucc) (fun k ↦ F k.castSucc))
         (F (Fin.last n))).symm ▸ hboth
     exact (concat_succ p F).symm ▸ Set.range_subset_iff.mp htrans

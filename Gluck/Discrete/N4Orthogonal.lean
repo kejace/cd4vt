@@ -33,7 +33,7 @@ def orthogonalQuad (a b c d : ℝ) : ZMod 4 → ℂ := fun i =>
     ⟨i.val, i.val_lt⟩
 
 /-- A segment whose endpoints lie on the real and imaginary coordinate axes. -/
-def axisSegment (x y : ℝ) : Set ℂ :=
+noncomputable def axisSegment (x y : ℝ) : Set ℂ :=
   segment ℝ (x : ℂ) ((y : ℂ) * Complex.I)
 
 private lemma axisSegment_data {x y : ℝ} {z : ℂ} (hz : z ∈ axisSegment x y) :

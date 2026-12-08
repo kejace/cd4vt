@@ -82,7 +82,7 @@ theorem fderiv_closureMapR3_inr
     fderiv ℝ closureMapR3 (κ, ℓ) ∘L
         ContinuousLinearMap.inr ℝ (ZMod n → ℝ) (ZMod n → ℝ) =
       fderiv ℝ (fun L => closureMapR3 (κ, L)) ℓ := by
-  have hf := (contDiffAt_closureMapR3_joint (r := 1) hw).hasStrictFDerivAt one_ne_zero
+  have hf := (contDiffAt_closureMapR3_joint (r := 1) hw).hasStrictFDerivAt_fderiv one_ne_zero
   have hi : HasFDerivAt (fun L : ZMod n → ℝ => (κ, L))
       (ContinuousLinearMap.inr ℝ (ZMod n → ℝ) (ZMod n → ℝ)) ℓ := by
     rw [show ContinuousLinearMap.inr ℝ (ZMod n → ℝ) (ZMod n → ℝ) =

@@ -192,7 +192,7 @@ theorem nonempty_regularFourAnchor_of_adjacent_unequal_producer
     exact hall n κ c hκ hdfv
   intro k
   induction k using Nat.strong_induction_on with
-  | h k ih =>
+  | ind k ih =>
     intro w c hw hd
     by_cases hne : ∀ i, w i ≠ w (i + 1)
     · exact hbase k w c hd.four_le_period hw hd hne
