@@ -73,7 +73,7 @@ theorem lengthClosureMap_hasStrictFDerivAt_of_nonneg_lt_edgeCap [NeZero n]
   have hC : ContDiffAt ℝ 1
       (fun L ↦ (closureGap kappa L, turningSum kappa L - 2 * Real.pi)) ell :=
     hE.prodMk (hT.sub contDiffAt_const)
-  simpa only [closureMapR3] using hC.hasStrictFDerivAt one_ne_zero
+  simpa only [closureMapR3] using hC.hasStrictFDerivAt_fderiv one_ne_zero
 
 /-- A regular closed anchor with nonnegative lengths opens whenever one
 kernel direction points into every collapsed length face. -/

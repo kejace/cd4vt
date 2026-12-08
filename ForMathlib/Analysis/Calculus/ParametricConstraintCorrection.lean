@@ -52,7 +52,7 @@ theorem ContDiffAt.exists_parametricConstraintCorrection
   have hd : fderiv ℝ (fun v => f (L v)) ((p₀, x₀), (0 : F)) =
       fderiv ℝ f (p₀, x₀) ∘L L := by
     have hf' : HasStrictFDerivAt f (fderiv ℝ f (p₀, x₀)) (L ((p₀, x₀), 0)) := by
-      simpa only [hL₀] using hf.hasStrictFDerivAt hn
+      simpa only [hL₀] using hf.hasStrictFDerivAt_fderiv hn
     have h := hf'.comp ((p₀, x₀), (0 : F))
       L.hasStrictFDerivAt
     exact h.hasFDerivAt.fderiv

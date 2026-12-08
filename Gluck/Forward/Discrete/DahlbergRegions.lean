@@ -1147,7 +1147,7 @@ theorem normalizedCircumcenter_mem_closedDisk {a : ℝ} {z : ℂ} (hz : z.im ≠
   linarith
 
 /-- Dahlberg's exact oriented region `δ(P,e)` in normalized coordinates. -/
-def normalizedDahlbergRegion (a y k : ℝ) : Set ℂ :=
+noncomputable def normalizedDahlbergRegion (a y k : ℝ) : Set ℂ :=
   if 0 < k then normalizedClosedDisk a y ∩ normalizedEdgeHalfPlane
   else if k < 0 then
     normalizedClosedExterior a y ∪ (normalizedClosedDisk a y ∩ normalizedEdgeHalfPlane)
@@ -1237,7 +1237,7 @@ def transportedEdgeHalfPlane (u w : ℂ) : Set ℂ :=
 
 /-- Dahlberg's exact oriented region transported to arbitrary Euclidean
 coordinates. -/
-def transportedDahlbergRegion (u w : ℂ) (a y k : ℝ) : Set ℂ :=
+noncomputable def transportedDahlbergRegion (u w : ℂ) (a y k : ℝ) : Set ℂ :=
   directIsometryImage u w (normalizedDahlbergRegion a y k)
 
 /-- Centre of the transported coaxial family. -/
