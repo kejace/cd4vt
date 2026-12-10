@@ -3,6 +3,7 @@
 Paper and Lean 4 / Mathlib formalization answering Tabachnikov's Problem 2
 ([arXiv:0710.5902](https://arxiv.org/abs/0710.5902)).
 Website: <https://kejace.github.io/cd4vt/>.
+Paper: <https://hexagonmath.org/2610.00295v1>.
 
 Every cyclic sequence of positive numbers `r₁, …, rₙ` (`n ≥ 4`) with at least
 two local maxima and two local minima, with extrema counted as plateaus, is the
