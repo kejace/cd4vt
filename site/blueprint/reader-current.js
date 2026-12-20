@@ -16,6 +16,12 @@ async function resolveLocation() {
 }
 function annotate() {
   scheduled=false;
+  for (const a of document.querySelectorAll('a.project-home:not([data-paper-home])')) {
+    a.dataset.paperHome='1';
+    a.href='/web/';
+    a.title='Back to paper overview';
+    a.textContent='← Paper overview';
+  }
   for (const stat of document.querySelectorAll('.project-stats .pstat')) {
     if (/\d+%/.test(stat.textContent)) {stat.hidden=true;continue;}
     for (const text of stat.childNodes) {
